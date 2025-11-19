@@ -110,3 +110,4 @@ const createUserName = (fN,lN) => {
 }
 console.log('Exercise 11 Result:', createUserName("Samantha", "Green"));
 
+// I'm done coding
